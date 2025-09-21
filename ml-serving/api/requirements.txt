@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pydantic
+sqlalchemy
+psycopg2-binary
+motor
+boto3
+celery[redis]
+prometheus-client
+pyjwt
+numpy
+torch       # or tensorflow
+python-dotenv
